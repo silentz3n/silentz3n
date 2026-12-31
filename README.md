@@ -2,7 +2,7 @@
 
 (React.js | Next.js | Vue.js | Node.js | Javascript | Typescript | GoLang | PHP | MySQL | PostgreSQL | MongoDB)
 
-- 🔭 I'm a backend engineer at @DeliveryMuchBrasil,
+- 🔭 I'm a senior fullstack sofware engineer at AB Inbev,
 - 🎓 Bachelor in Computer Science,
 - 🌐 Passionate about programming,
 - 🌱 Actually learning Rust.
